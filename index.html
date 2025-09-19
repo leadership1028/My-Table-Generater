@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Creator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+        <h1 style="font-family:  Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">Developed by : Maaz Ansari</h1><br>
+    <h2 style="font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Table Generater</h2>
+</div>
+
+    <br>
+    <br>
+    <br>
+    <div class="outerbox"style="background-image: url(da8c86b7-4595-4a53-b55d-8b9271d40bcc.jpg);">
+        
+        <form class="inliner" onsubmit="call(); return false">
+            <label for="va11">Table Number : <br><input type="number" required placeholder="Enter Table :" id="va11" style=" border-radius: 7px;width: 100%; padding: 12px 30px; "></label>
+            <br>
+            <label for="va12">Table Limit : <br><input type="number" required placeholder="Enter Table Count :" id="va12" style="border-radius: 7px;width: 100%; padding: 12px 30px;"></label>
+            <br>
+            <button class="btn" >Table Generater </button>
+        </form>
+        <div id="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
